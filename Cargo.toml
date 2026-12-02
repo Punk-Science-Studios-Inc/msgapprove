@@ -1,0 +1,15 @@
+[package]
+name = "msgapprove"
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+getrandom = "0.4"
+humantime = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_urlencoded = "0.7"
+tempfile = "3"
+tiny_http = "0.12"
